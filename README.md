@@ -102,8 +102,7 @@ sequenceDiagram
     end
     deactivate Security
 ```
-ER Diagram
-```
+```mermaid
 erDiagram
     USERS ||--o{ USERS_ROLES : has
     ROLE ||--o{ USERS_ROLES : assigned
